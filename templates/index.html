@@ -1,5 +1,10 @@
 {% extends "base.html" %}
 
+{% block nav %}
+    <li>Hello, {{ username }}</li>
+    <li><a href="/logout" class="secondary">Logout</a></li>
+{% endblock %}
+
 {% block content %}
 <section id="add-task-form">
     <h3>New Task</h3>

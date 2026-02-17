@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block nav %}
+    <li><a href="/login">Login</a></li>
+{% endblock %}
+
+{% block content %}
+<section>
+    <h2>Register</h2>
+    {% if let Some(err) = error %}
+        <p style="color: red;">{{ err }}</p>
+    {% endif %}
+    <form action="/register" method="post">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <input type="submit" value="Register">
+    </form>
+</section>
+{% endblock %}
