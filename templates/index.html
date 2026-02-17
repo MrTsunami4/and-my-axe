@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section id="add-task-form">
+    <h3>New Task</h3>
+    <form hx-post="/web/tasks" hx-target="#task-list" hx-swap="beforeend" hx-on::after-request="this.reset()">
+        <fieldset>
+            <input type="text" name="title" placeholder="What needs to be done?" required>
+            <textarea name="description" placeholder="Any details?"></textarea>
+            <input type="submit" value="Add Task">
+        </fieldset>
+    </form>
+</section>
+
+<section>
+    <h3>All Tasks</h3>
+    <div id="task-list">
+        {% for task in tasks %}
+            {% include "task_item.html" %}
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

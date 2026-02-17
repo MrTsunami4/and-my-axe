@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>And My Axe - Task Manager</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <script src="https://unpkg.com/htmx.org@2.0.4"></script>
+    <style>
+        .completed { text-decoration: line-through; color: gray; }
+        .task-item { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem; padding: 0.5rem; border-bottom: 1px solid #ccc; }
+        .task-content { flex-grow: 1; margin-right: 1rem; }
+    </style>
+</head>
+<body hx-boost="true">
+    <main class="container">
+        <header>
+            <h1>🪓 And My Axe</h1>
+            <p>Simple task management with Axum, Askama, and htmx.</p>
+        </header>
+
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
