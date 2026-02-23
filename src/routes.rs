@@ -5,7 +5,7 @@ use axum::{
 use sqlx::SqlitePool;
 use tracing::debug;
 
-use crate::web_controllers::{
+use crate::controllers::{
     render_index, render_login, render_register, web_create_task, web_delete_task, web_login,
     web_logout, web_register, web_toggle_task,
 };

@@ -1,7 +1,7 @@
+mod controllers;
 mod db;
 mod models;
 mod routes;
-mod web_controllers;
 
 use routes::create_routes;
 use tracing::{error, info};
